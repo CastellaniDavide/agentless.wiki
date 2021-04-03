@@ -10,6 +10,7 @@
     - [Execution examples](./Execution-examples)
     - [Output location](./Output-location)
 - Extra
+    - [YouTube Playlist](https://www.youtube.com/playlist?list=PLRDpL0F-q5Uvcka25LnMdieazgXU02v1J)
     - [Directories structure](./Directories-structure)
     - [Changelog](https://github.com/CastellaniDavide/agentless/blob/main/docs/CHANGELOG.txt)
     - [Code of conduct](https://github.com/CastellaniDavide/agentless/blob/main/docs/CODE_OF_CONDUCT.md)

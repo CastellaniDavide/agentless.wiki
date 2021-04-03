@@ -5,9 +5,9 @@ To install this tools you need some preinstalled softwares.
 ## Windows
 If you are on Windows you needs to install: choco & VirtualBox into C:\Work\ folder
 
-[![See video](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+[![See video](https://img.youtube.com/vi/M_hPZVqirno/0.jpg)](https://www.youtube.com/watch?v=M_hPZVqirno)
 
 ## Linux
 If you are on Linux you need to install virtualbox
 
-[See video]()
+[![See video](https://img.youtube.com/vi/B597Mi7i8yQ/0.jpg)](https://www.youtube.com/watch?v=B597Mi7i8yQ)

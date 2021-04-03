@@ -16,3 +16,7 @@ On this tool you can pass this paramers:
  - [--url=... --token=... --table=...] - enable the upload to HarperDB (Replace "..." with the value(s))
 
 If you are on Ubuntu you can always see the synopsis typing: ```man agentsless```
+
+## Example video
+
+[![See video](https://img.youtube.com/vi/l0e9ZI87Rzo/0.jpg)](https://www.youtube.com/watch?v=l0e9ZI87Rzo)
