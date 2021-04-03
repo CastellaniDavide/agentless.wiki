@@ -1,6 +1,6 @@
 - [Home](./)
 - [Description](./Description)
-- [Directoriesstructure](./Directories-structure)
+- [Directories structure](./Directories-structure)
 
 - [Required](./Required)
 - [Installation](./Installation)
