@@ -1,5 +1,5 @@
-Made by Castellani Davide 
+Made by Castellani Davide (@DavideC03)
 If you have any problem please contact me:
 - [help@castellanidavide.it](mailto:help@castellanidavide.it)
-- [Discussion](https://github.com/CastellaniDavide/agentless/discussions)
+- [Discussions](https://github.com/CastellaniDavide/agentless/discussions)
 - [Issue](https://github.com/CastellaniDavide/agentless/issues)
