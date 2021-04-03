@@ -1,4 +1,4 @@
-Wiki:
+![Wiki](https://thumbs.dreamstime.com/b/testo-di-parola-di-colore-d-wiki-84158796.jpg)
 - [Home](./)
 - [Description](./Description)
 - Before to use it
