@@ -1,0 +1,54 @@
+# 
+![](https://cdn.analyticsvidhya.com/wp-content/uploads/2019/05/data-science-framework.png)
+ - .gitignore
+ - setup.py
+ - LICENSE.md
+ - .github
+   - ISSUE_TEMPLATE
+     - bug_report.md
+     - feature-request.md
+   - workflows
+     - on-push.yml
+     - on-release.yml
+ - choco
+   - ReadMe.md
+   - set.txt
+   - agentless.nuspec
+   - tools
+     - chocolateyinstall.ps1
+     - chocolateyuninstall.ps1
+     - LICENSE.txt
+     - VERIFICATION.txt
+     - agentless-install.c
+     - agentless-install.exe
+     - agentless-install.o
+     - agentless.c
+     - agentless.exe
+     - agentless.o
+ - debian
+   - agentless.1
+   - agentless.c
+   - Makefile
+   - requirements.in
+   - debian
+     - changelog
+     - compat
+     - control
+     - copyright
+     - postinst
+     - postrm
+     - preinst
+     - rules
+     - source
+ - docs
+   - logo.png
+   - \*.md
+ - flussi (example output(s))
+   - net.csv
+   - OS.csv
+ - log (example log(s))
+   - trace.log
+ - requirements
+   - requirements.txt
+ - agentless
+   - \_\_init\_\_.py
