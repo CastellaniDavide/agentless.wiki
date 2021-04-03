@@ -2,7 +2,7 @@
 - [Home](./)
 - [Description](./Description)
 - Before to use it
-    - [Required](./Required)
+    - [Requirements](./Requirements)
     - [Installation](./Installation)
     - [Update](./Update)
     - [Delete](./Delete)
