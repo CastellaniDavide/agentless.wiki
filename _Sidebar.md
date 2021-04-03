@@ -1,10 +1,20 @@
-Wiki structure
+Wiki:
 - [Home](./)
 - [Description](./Description)
-- [Directories structure](./Directories-structure)
-- [Required](./Required)
-- [Installation](./Installation)
-- [Update](./Update)
-- [Delete](./Delete)
-- [Execution examples](./Execution-examples)
-- [Output location](./Output-location)
+- Before to use it
+    - [Required](./Required)
+    - [Installation](./Installation)
+    - [Update](./Update)
+    - [Delete](./Delete)
+- How to use it
+    - [Execution examples](./Execution-examples)
+    - [Output location](./Output-location)
+- Extra
+    - [Directories structure](./Directories-structure)
+    - [Changelog](https://github.com/CastellaniDavide/agentless/blob/main/docs/CHANGELOG.txt)
+    - [Code of conduct](https://github.com/CastellaniDavide/agentless/blob/main/docs/CODE_OF_CONDUCT.md)
+    - [Contributing](https://github.com/CastellaniDavide/agentless/blob/main/docs/CONTRIBUTING.md)
+- Help
+    - [Discussions](https://github.com/CastellaniDavide/agentless/discussions)
+    - [Issue](https://github.com/CastellaniDavide/agentless/issues)
+    - [help@castellanidavide.it](mailto:help@castellanidavide.it)
