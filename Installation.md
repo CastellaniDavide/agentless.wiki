@@ -1,4 +1,3 @@
-# Installation
 ![](https://dctacademy.com/wp-content/uploads/2016/12/install.jpeg)
  - choco (Windows) (as Administartor)
    - ```choco install agentless --version=01.01```
