@@ -1,4 +1,3 @@
-# Delete
 ![](http://cdn.onlinewebfonts.com/svg/img_105952.png)
   - Windows (using choco):
     - ```choco remove agentless```
